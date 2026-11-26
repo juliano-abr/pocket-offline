@@ -1,0 +1,35 @@
+{
+  "name": "pocket-offline",
+  "private": true,
+  "version": "0.1.0",
+  "description": "An offline-first personal finance app: local SQLite, a persistent sync queue, and server-side conflict resolution.",
+  "packageManager": "pnpm@10.33.4",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "bash scripts/verify.sh",
+    "server": "pnpm --filter @pocket/server dev",
+    "mobile": "pnpm --filter @pocket/mobile start",
+    "mobile:web": "pnpm --filter @pocket/mobile web"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.19.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "jest": "^30.2.0",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.5",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.48.0"
+  }
+}

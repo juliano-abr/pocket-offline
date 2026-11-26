@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+.expo/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+/apps/*/ios/
+/apps/*/android/
+.DS_Store
+data/
+expo-env.d.ts

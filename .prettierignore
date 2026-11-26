@@ -1,0 +1,5 @@
+coverage
+dist
+.expo
+pnpm-lock.yaml
+expo-env.d.ts

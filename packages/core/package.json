@@ -1,0 +1,24 @@
+{
+  "name": "@pocket/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Domain logic, local persistence and the sync engine. No React, no Expo imports.",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@pocket/shared": "workspace:*",
+    "zod": "^4.1.12"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --pretty false",
+    "test": "jest --colors=false"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "better-sqlite3": "^13.2.0"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing/index.ts"
+  }
+}
